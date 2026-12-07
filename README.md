@@ -1,4 +1,4 @@
-# SDA-Diff
+# SDA-Diff (AAAI2027)
 
 **SDA-Diff: Spatial Difficulty-Aware Asynchronous Diffusion Model for Low-Light Image Enhancement**
 
